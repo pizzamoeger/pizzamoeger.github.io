@@ -170,7 +170,8 @@ dialog[open] {
 .msg {
     font-size:1.25rem;
     line-height:1.5;
-    margin:14px 0 24px
+    margin:14px 0 24px;
+    align-items: center
 }
 
 .close {
@@ -199,3 +200,7 @@ dialog[open] {
     cursor:pointer
 }
 
+.msgtxt {
+    width: min(92vw, 420px);
+    margin:0 auto;
+}
