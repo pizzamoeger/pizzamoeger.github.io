@@ -10,16 +10,25 @@
 <body>
     <main>
         <h1>Adventskalender</h1>
-        <!--<p class="sub">Open a door to read the day’s message.</p>-->
         <div class="grid" id="grid"></div>
-        <button class="reset" id="reset">Close all doors</button>
+        <button class="reset" id="reset">Clear cache</button>
     </main>
 
     <dialog id="dlg" aria-labelledby="dday">
         <div class="inner">
-        <p class="day" id="dday"></p>
-        <p class="msg" id="dmsg"></p>
-        <button class="close" id="close">Close</button>
+            <p class="day" id="dday"></p>
+            <div class="msg" id="dmsg"></div>
+            <button class="close" id="close">Close</button>
+        </div>
+    </dialog>
+
+    <dialog id="welcome" aria-labelledby="wtitle">
+        <div class="inner" style="width: min(92vw, 420px);">
+            <h2 id="wtitle">Liebe Mama, Lieber Papa</h2>
+            <p class="msg">Dieses Jahr gibt es wieder einen Adventskalender!!!!!!</p>
+            <p class="msg">Digital. Wenn Hannah alles richtig gemacht hat, könnt ihr jeden Tag ein neues Türchen öffnen (und die alten natürlich auch noch).</p>
+            <p class="msg">LG Laura und Hannah</p>
+            <button class="close" id="welcomeClose">LOS GEHT'S</button>
         </div>
     </dialog>
 
