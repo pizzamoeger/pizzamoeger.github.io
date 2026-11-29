@@ -89,7 +89,7 @@ h1 {
 
 .door.disabled {
     cursor:not-allowed;
-    opacity:.5
+    opacity:.7
 }
 
 .door:hover {

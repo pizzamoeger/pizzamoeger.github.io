@@ -6,7 +6,7 @@ if (new Date().getMonth() === 11) {
     const today = new Date().getDate();
     availableDays = days.filter(d => d <= today);
 }*/
-const availableDays = days; // all doors are available for now
+const availableDays = [1, 2, 3, 4, 5, 6, 7, 8, 9]; // all doors are available for now
 
 const grid = document.getElementById('grid'),dlg=document.getElementById('dlg'),welcome=document.getElementById('welcome');
 const colors = ["#c8553d","#2f6f5e","#b8862b","#7a3b52","#3b5b86","#9a4a2e"];
