@@ -1,12 +1,12 @@
 const days = [3,16,11,5,13,14,20,18,23,4,10,6,24,7,19,2,8,1,12,15,17,22,21,9];
 
 // TODO: update every day
-/*let availableDays = [];
+let availableDays = [];
 if (new Date().getMonth() === 11) {
     const today = new Date().getDate();
     availableDays = days.filter(d => d <= today);
-}*/
-const availableDays = days; // all doors are available for now
+}
+//const availableDays = days; // all doors are available for now
 
 const grid = document.getElementById('grid'),dlg=document.getElementById('dlg'),welcome=document.getElementById('welcome');
 const colors = ["#c8553d","#2f6f5e","#b8862b","#7a3b52","#3b5b86","#9a4a2e"];
@@ -99,13 +99,13 @@ dlg.addEventListener('click', e=>{
     if (e.target===dlg) dlg.close()
     });
 
-document.getElementById('reset').onclick=()=>{
+/*document.getElementById('reset').onclick=()=>{
     opened=[];
     seen=false;
     save();
     renderPopup();
     render()
-};
+};*/
 
 renderPopup();
 render();
